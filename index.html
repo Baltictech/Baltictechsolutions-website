@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Baltic Tech Solutions — Modern Clothing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f0f10;
+      --card:#151516;
+      --muted:#bdbdbd;
+      --accent:#e63946;
+      --accent-2:#0077ff;
+      --text:#ececec;
+      --radius:12px;
+      --maxw:1100px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: "Montserrat", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:var(--bg);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+    .wrap{max-width:var(--maxw);margin:0 auto;padding:48px 20px;}
+    header{
+      display:flex;align-items:center;justify-content:space-between;
+      gap:20px;margin-bottom:40px;
+    }
+    .brand{
+      display:flex;align-items:center;gap:12px;
+    }
+    .logo{
+      width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,#222,#111);
+      display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px;color:var(--text);
+      border:1px solid rgba(255,255,255,0.03);
+    }
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600;}
+    nav a.primary{color:var(--text);background:linear-gradient(90deg,var(--accent),var(--accent-2));padding:10px 14px;border-radius:8px;}
+    .hero{
+      display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;margin-bottom:48px;
+    }
+    .hero-left h1{font-size:44px;margin:0 0 12px;}
+    .hero-left p{color:var(--muted);margin:0 0 20px;}
+    .btn-row{display:flex;gap:12px;}
+    .btn{padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;}
+    .btn-outline{border:1px solid rgba(255,255,255,0.06);color:var(--text);background:transparent;}
+    .btn-primary{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:white;}
+    .hero-right{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);}
+    .featured{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:36px;}
+    .card{background:var(--card);border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,0.03);}
+    .card img{width:100%;height:220px;object-fit:cover;display:block;}
+    .card .meta{padding:14px;}
+    .price{font-weight:700;color:var(--accent);float:right;}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px;margin-bottom:36px;}
+    .about, .contact{background:linear-gradient(180deg,rgba(255,255,255,0.01),transparent);padding:20px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);}
+    footer{padding:20px 0;color:var(--muted);font-size:14px;text-align:center;}
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr;gap:20px;}
+      .hero-right{order: -1;}
+    }
+    form input, form textarea{
+      width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:#0b0b0b;color:var(--text);margin-bottom:10px;
+    }
+    form button{padding:10px 14px;border-radius:8px;border:0;background:var(--accent);color:white;font-weight:700;}
+    .tag{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,0.03);color:var(--muted);font-size:13px;margin-bottom:10px;}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">BTS</div>
+        <div>
+          <div style="font-weight:700;font-size:16px">Baltic Tech Solutions</div>
+          <div style="color:var(--muted);font-size:13px">Modern clothing</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="primary">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+<div class="hero-left">
+        <div class="tag">New Collection • 2025</div>
+        <h1>Style that fits your everyday.</h1>
+        <p>Timeless, comfortable, and built to last. Browse a curated selection of essentials and statement pieces — designed with care.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#shop">Shop the showcase</a>
+          <a class="btn btn-outline" href="#about">Our story</a>
+        </div>
+        <div style="margin-top:22px;color:var(--muted);font-size:14px">
+          <strong>Sample price range:</strong> €15 — €120
+        </div>
+      </div>
+      <aside class="hero-right">
+        <div style="font-weight:700;margin-bottom:8px">Featured</div>
+        <div style="display:flex;gap:12px;align-items:center;">
+          <img src="https://source.unsplash.com/160x160/?fashion,clothes,hoodie" alt="featured" style="width:72px;height:72px;border-radius:8px;object-fit:cover">
+          <div>
+            <div style="font-weight:700">Comfy Hoodie</div>
+            <div style="color:var(--muted);font-size:13px">€39</div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="shop">
+      <h2 style="margin-bottom:12px">Collections</h2>
+      <div class="featured">
+        <div class="card">
+          <img src="https://source.unsplash.com/600x400/?mens-fashion,shirt" alt="Men's Tee">
+          <div class="meta">
+            <div style="font-weight:700">Black T-Shirt <span class="price">€25</span></div>
+            <div style="color:var(--muted);font-size:13px;margin-top:6px">Premium cotton, regular fit. Available S–XL.</div>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://source.unsplash.com/600x400/?denim,jacket" alt="Denim Jacket">
+          <div class="meta">
+            <div style="font-weight:700">Classic Denim Jacket <span class="price">€59</span></div>
+            <div style="color:var(--muted);font-size:13px;margin-top:6px">Timeless cut with button closure. Unisex sizing.</div>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://source.unsplash.com/600x400/?dress,fashion" alt="Summer Dress">
+          <div class="meta">
+            <div style="font-weight:700">Summer Dress <span class="price">€45</span></div>
+            <div style="color:var(--muted);font-size:13px;margin-top:6px">Lightweight fabric, flowy silhouette.</div>
+          </div>
+        </div>
+      </div>
+      <h3 style="margin-bottom:12px">All pieces</h3>
+      <div class="grid">
+        <div class="card">
+          <img src="https://source.unsplash.com/500x500/?hoodie,clothes" alt="Hoodie">
+          <div class="meta">
+            <div style="font-weight:700">Men's Hoodie <span class="price">€39</span></div>
+            <div style="color:var(--muted);font-size:13px;margin-top:6px">Cozy, brushed interior.</div>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://source.unsplash.com/500x500/?tshirt,black" alt="Tshirt">
+          <div class="meta">
+            <div style="font-weight:700">Black T-shirt <span class="price">€25</span></div>
+            <div style="color:var(--muted);font-size:13px;margin-top:6px">Everyday essential.</div>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://source.unsplash.com/500x500/?cap,baseball" alt="Cap">
+          <div class="meta">
+            <div style="font-weight:700">Cap <span class="price">€15</span></div>
+            <div style="color:var(--muted);font-size:13px;margin-top:6px">Structured front, adjustable strap.</div>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://source.unsplash.com/500x500/?jeans,denim" alt="Jeans">
+          <div class="meta">
+            <div style="font-weight:700">Slim Jeans <span class="price">€49</span></div>
+            <div style="color:var(--muted);font-size:13px;margin-top:6px">Stretch denim for comfort.</div>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://source.unsplash.
+com/500x500/?jacket,leather" alt="Jacket">
+          <div class="meta">
+            <div style="font-weight:700">Leather Jacket <span class="price">€120</span></div>
+            <div style="color:var(--muted);font-size:13px;margin-top:6px">Premium faux-leather finish.</div>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://source.unsplash.com/500x500/?sweater,winter" alt="Sweater">
+          <div class="meta">
+            <div style="font-weight:700">Knit Sweater <span class="price">€55</span></div>
+            <div style="color:var(--muted);font-size:13px;margin-top:6px">Warm and soft.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" style="margin-bottom:28px;">
+      <h2>About Us</h2>
+      <div class="about" style="margin-top:12px">
+        <p style="margin-top:0;color:var(--muted)">Baltic Tech Solutions started with a simple idea: create everyday clothing that's comfortable, reliable, and looks great. We focus on quality fabrics, clean design, and fair pricing. Every collection is designed with versatility in mind so you can build a wardrobe that lasts.</p>
+        <p style="color:var(--muted);margin-bottom:0">Want to partner with us or stock our pieces? Email <a href="mailto:baltictechsolutionssia@inbox.lv" style="color:var(--text);text-decoration:underline">baltictechsolutionssia@inbox.lv</a></p>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-bottom:28px;">
+      <h2>Contact</h2>
+      <div class="contact" style="margin-top:12px;display:grid;grid-template-columns:1fr 320px;gap:18px;">
+        <div>
+          <form onsubmit="event.preventDefault(); alert('Message sent — this is a demo showcase site. Replace the form action with your email endpoint.');">
+            <input type="text" placeholder="Your name" required>
+            <input type="email" placeholder="Your email" required>
+            <textarea rows="5" placeholder="Message"></textarea>
+            <button type="submit">Send message</button>
+          </form>
+        </div>
+        <aside style="color:var(--muted);">
+          <div style="font-weight:700;margin-bottom:6px">Baltic Tech Solutions</div>
+          <div>Email: baltictechsolutionssia@inbox.lv</div>
+          <div>Address: Daugavgrivas 94-4, Riga, Latvia, LV-1007</div>
+          <div>Phone: +371 20226843</div>
+          <div style="margin-top:8px">Follow us</div>
+          <div style="margin-top:8px"><a href="#" style="color:var(--muted);text-decoration:none">Instagram</a> · <a href="#" style="color:var(--muted);text-decoration:none">Facebook</a></div>
+        </aside>
+      </div>
+    </section>
+
+    <footer>
+      © Baltic Tech Solutions — Designed as a demo showcase site • Prices shown are examples.
+    </footer>
+  </div>
+</body>
+</html>
